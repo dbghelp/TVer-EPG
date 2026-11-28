@@ -20,36 +20,6 @@
 		<display-name>フジテレビ</display-name>
 		<icon src="https://statics.tver.jp/images/icon/cx.jpg" />
 	</channel>
-	<programme channel="ntv" start="20261121103000 +0000" stop="20261121115400 +0000">
-		<title>俺たちの箱根駅伝</title>
-		<desc>本選突入直前SP!!</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/lebnn2szo1.jpg?v=8c5aae27" />
-	</programme>
-	<programme channel="ntv" start="20261121115400 +0000" stop="20261121120000 +0000">
-		<title>お知らせ</title>
-		<desc>リアルタイム配信予定の番組は「日テレ系」タブよりご確認いただけます。</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/lexmuuw4ok.jpg?v=64672bca" />
-	</programme>
-	<programme channel="ntv" start="20261121120000 +0000" stop="20261121130900 +0000">
-		<title>俺たちの箱根駅伝</title>
-		<desc>#07【池井戸潤×大泉洋】運命のメンバー発表!!ついに本選へ</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/le78jubgb4.jpg?v=152b38ae" />
-	</programme>
-	<programme channel="ntv" start="20261121130900 +0000" stop="20261121131500 +0000">
-		<title>お知らせ</title>
-		<desc>リアルタイム配信予定の番組は「日テレ系」タブよりご確認いただけます。</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/le7e6a2xon.jpg?v=cc6fa6e0" />
-	</programme>
-	<programme channel="ntv" start="20261121131500 +0000" stop="20261121140900 +0000">
-		<title>追跡取材 news LOG</title>
-		<desc>和久田麻由子とたどる、記者たちの取材の軌跡。土曜日の夜、注目のニュースや話題の真相に迫る「追跡ドキュメンタリー型」ニュース番組です。</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/lecah4m9ab.jpg?v=ca533a60" />
-	</programme>
-	<programme channel="ntv" start="20261121140900 +0000" stop="20261121202500 +0000">
-		<title>配信休止</title>
-		<desc>配信休止</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/lez36ch5yw.jpg?v=c889dd45" />
-	</programme>
 	<programme channel="ntv" start="20261121202500 +0000" stop="20261122095500 +0000">
 		<title>配信休止</title>
 		<desc>配信休止</desc>
@@ -115,41 +85,6 @@
 		<desc>配信休止</desc>
 		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/le59qecir8.jpg?v=06c9a074" />
 	</programme>
-	<programme channel="ex" start="20261121095600 +0000" stop="20261121115400 +0000">
-		<title>サンドウィッチマン＆芦田愛菜の博士ちゃん</title>
-		<desc>長澤まさみ参戦！昭和レトロ自販機の旅&amp;博士ちゃんのお宝大調査SP！</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/le5v6k86yn.jpg?v=5c24093b" />
-	</programme>
-	<programme channel="ex" start="20261121115400 +0000" stop="20261121125700 +0000">
-		<title>サタデーステーション</title>
-		<desc>高島彩▽３連休初日“強烈寒波”で列島混乱…影響いつまで？▽“冷遇”で広がる余波…日中関係改善の糸口は？▽前橋市でクマ警戒続く…出没増加の要因は“山の異変”か？</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/leuw4q8ny7.jpg?v=186838c7" />
-	</programme>
-	<programme channel="ex" start="20261121125700 +0000" stop="20261121130000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://statics.tver.jp/images/icon/ex.jpg" />
-	</programme>
-	<programme channel="ex" start="20261121130000 +0000" stop="20261121135400 +0000">
-		<title>あにいもうと</title>
-		<desc>#5</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/leqh12ls6p.jpg?v=33c88779" />
-	</programme>
-	<programme channel="ex" start="20261121135400 +0000" stop="20261121140000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://statics.tver.jp/images/icon/ex.jpg" />
-	</programme>
-	<programme channel="ex" start="20261121140000 +0000" stop="20261121143000 +0000">
-		<title>はだかんぼうたち</title>
-		<desc>第7話</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/le0e40ym8u.jpg?v=cda7b9f9" />
-	</programme>
-	<programme channel="ex" start="20261121143000 +0000" stop="20261122093000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://statics.tver.jp/images/icon/ex.jpg" />
-	</programme>
 	<programme channel="ex" start="20261122093000 +0000" stop="20261122105000 +0000">
 		<title>土曜くりぃむ雑学</title>
 		<desc>日本全国大調査！“日本一”遠くから富士山が見える建物はどこ？
@@ -180,21 +115,6 @@
 		<title>報道ステーション</title>
 		<desc>冬日４００地点超に…連休最終日の観光地は▽火災から７年…沖縄・首里城正殿が一般公開▽核のごみ…住民説明会▽フィギュア・島田麻央▽優勝力士ほか</desc>
 		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/lek5kbvkwd.jpg?v=fceb9bd2" />
-	</programme>
-	<programme channel="tbs" start="20261121095100 +0000" stop="20261121115400 +0000">
-		<title>熱狂マニアさん！</title>
-		<desc>＜配信は19時から＞VIVANT天才頭脳参戦！くら寿司&amp;焼肉きんぐベスト１０当てろ！</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/le40w4vzlr.jpg?v=01e801c3" />
-	</programme>
-	<programme channel="tbs" start="20261121115400 +0000" stop="20261121125600 +0000">
-		<title>いくらかわかる金？</title>
-		<desc>人気朝市！茨城県・那珂湊の漁港でレインボー・ジャンボ軍団が爆食</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/leyitk5jk2.jpg?v=684c3867" />
-	</programme>
-	<programme channel="tbs" start="20261121125600 +0000" stop="20261121194000 +0000">
-		<title>配信休止</title>
-		<desc>配信休止</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/ler5yfc9or.jpg?v=98c6f597" />
 	</programme>
 	<programme channel="tbs" start="20261121194000 +0000" stop="20261122023500 +0000">
 		<title>配信休止</title>
@@ -281,26 +201,6 @@
 		<desc>配信休止</desc>
 		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/le8e8wt92k.jpg?v=a5eb7ae6" />
 	</programme>
-	<programme channel="tx" start="20261121093000 +0000" stop="20261121115500 +0000">
-		<title>出川哲朗の充電させてもらえませんか？</title>
-		<desc>出川哲朗の充電させてもらえませんか？【岩手】日本の絶景！遠野⇒浄土ヶ浜(宮古)</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/lelpdzp5k3.jpg?v=935f78f5" />
-	</programme>
-	<programme channel="tx" start="20261121115500 +0000" stop="20261121120000 +0000">
-		<title>配信準備中</title>
-		<desc>配信準備中</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/lef9mytjv4.jpg?v=679fc32b" />
-	</programme>
-	<programme channel="tx" start="20261121120000 +0000" stop="20261121125400 +0000">
-		<title>出没！アド街ック天国</title>
-		<desc>出没！アド街ック天国【千葉・野田】県の最北端！埼玉＆茨城に挟まれた“醤油”の街</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/lesq78wc5p.jpg?v=df42fe22" />
-	</programme>
-	<programme channel="tx" start="20261121125400 +0000" stop="20261121190000 +0000">
-		<title>配信準備中</title>
-		<desc>配信準備中</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/le5vs6aoqs.jpg?v=77e07afa" />
-	</programme>
 	<programme channel="tx" start="20261121190000 +0000" stop="20261122093000 +0000">
 		<title>配信準備中</title>
 		<desc>配信準備中</desc>
@@ -375,41 +275,6 @@
 		<title>配信準備中</title>
 		<desc>配信準備中</desc>
 		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/lesc6izdnf.jpg?v=26ec7e41" />
-	</programme>
-	<programme channel="cx" start="20261121090000 +0000" stop="20261121093000 +0000">
-		<title>配信番組のお知らせ</title>
-		<desc>🎞️🎥🎬</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/lec48vovuw.jpg?v=9076934b" />
-	</programme>
-	<programme channel="cx" start="20261121093000 +0000" stop="20261121120000 +0000">
-		<title>芸能人が本気で考えた！ドッキリGP</title>
-		<desc>＜配信は19時から＞KEY TO LIT対ふぉ〜ゆ〜SP</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/leen4d9vns.jpg?v=476e2754" />
-	</programme>
-	<programme channel="cx" start="20261121120000 +0000" stop="20261121141000 +0000">
-		<title>ジャンオニ！！！</title>
-		<desc>▼ヒカキン参戦３つ巴鬼ごっこ！MC千鳥ノブ＆阿部亮平</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/le0t4uwhi0.jpg?v=819e1d74" />
-	</programme>
-	<programme channel="cx" start="20261121141000 +0000" stop="20261121144000 +0000">
-		<title>さんまのお笑い向上委員会</title>
-		<desc>▼オズワルド伊藤の乱痴気プライベートを一番弟子が暴露！</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/lerz9s2tif.jpg?v=15775153" />
-	</programme>
-	<programme channel="cx" start="20261121144000 +0000" stop="20261121153500 +0000">
-		<title>再生のウズメ</title>
-		<desc>第8話 逆襲のウズメ！最悪トラウマ男にリベンジなるか</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/ledsikneh8.jpg?v=b5e42942" />
-	</programme>
-	<programme channel="cx" start="20261121153500 +0000" stop="20261121154500 +0000">
-		<title>配信番組のお知らせ</title>
-		<desc>🎞️🎥🎬</desc>
-		<icon src="https://statics.tver.jp/images/content/thumbnail/live/xlarge/leaiabf0y7.jpg?v=0156daf2" />
-	</programme>
-	<programme channel="cx" start="20261121154500 +0000" stop="20261122090000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://statics.tver.jp/images/icon/cx.jpg" />
 	</programme>
 	<programme channel="cx" start="20261122090000 +0000" stop="20261122093000 +0000">
 		<title>配信番組のお知らせ</title>
